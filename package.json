@@ -1,0 +1,15 @@
+{
+  "name": "court-wang",
+  "private": true,
+  "type": "module",
+  "description": "คอร์ทว่าง — iPhone web app: tennis courts near BTS Wongwian Yai, live availability, booking reminders.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "serve": "python3 -m http.server 8080",
+    "keys": "node scripts/gen-keys.mjs"
+  },
+  "devDependencies": {
+    "devalue": "^5.1.1",
+    "http_ece": "^1.2.0"
+  }
+}
