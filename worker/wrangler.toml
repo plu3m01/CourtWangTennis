@@ -1,0 +1,19 @@
+name = "court-wang"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[vars]
+# Your GitHub Pages origin: scheme + host only, no path. Several? separate with commas.
+ALLOWED_ORIGINS = "https://YOUR-GITHUB-USERNAME.github.io"
+VAPID_SUBJECT = "mailto:you@example.com"
+
+[[kv_namespaces]]
+binding = "STATE"
+id = "REPLACE_WITH_KV_ID"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[observability]
+enabled = true
